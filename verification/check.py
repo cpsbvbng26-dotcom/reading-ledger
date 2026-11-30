@@ -514,7 +514,7 @@ BREAKS = [
     (C[7], "an action named by its version", sub(".github/workflows/check.yml", "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1", "actions/checkout@v7")),
     (C[7], "the network job writes", sub(".github/workflows/check.yml", "contents: read", "contents: write")),
     (C[8], "labels.yml drops a label", sub(".github/workflows/labels.yml", 'gh label create "erratum"', 'gh label create "error"')),
-    (C[9], "CLAUDE.md loses rule 17", sub("CLAUDE.md", "`list_issues` で一覧を取らない", "`list_issues` で一覧を取る")),
+    (C[9], "CLAUDE.md loses rule 17", sub("CLAUDE.md", "同意があっても渡さない。", "同意があれば渡す。")),
     (C[10], "a sentence not in です/ます", add("README.md", "\n台帳は論文ごとに置く。\n")),
     (C[10], "you in English", add("README.en.md", "\nYour ledger is here.\n")),
     (C[11], "a count that differs from the ledgers", sub("README.md", "台帳は 4 本です。", "台帳は 5 本です。")),
