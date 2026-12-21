@@ -9,9 +9,10 @@ The archive is on Zenodo. The DOI of the first version is [`10.5281/zenodo.24382
 ## Ledgers
 
 The ledgers are TOML files in `ledger/`, one per work.
-There are 4 ledgers with 93 items in all.
-They cover the paper of golden-window-resolution, its continuity paper (`continuity/paper/joint-continuity.tex`, with `continuity/REFEREE.md`), the literature check in `games/README.md` of trinity-operator, and the record of the literature check of 2026-11-18, kept as `sources/lit-check-2026-11-18.md`.
-The last is a search record, not a work: its items need not be cited anywhere.
+There are 5 ledgers with 99 items in all.
+They cover the paper of golden-window-resolution, its continuity paper (`continuity/paper/joint-continuity.tex`, with `continuity/REFEREE.md`), and the literature check in `games/README.md` of trinity-operator.
+They also cover the records of the literature checks of 2026-11-18 and 2026-12-22, kept in `sources/`.
+The ledgers whose names start with `lit-check` are search records, not works: their items need not be cited anywhere.
 
 ## Fields of an entry
 
@@ -92,6 +93,8 @@ The search record (`sources/lit-check-2026-11-18.md`) is a report written by Cla
 It is a literature check assisted by a language model, not a record of a person reading the items.
 The first person in it ("my own check") is Claude Code, the writer of the report.
 It is kept unchanged.
+The record of 2026-12-22 (`sources/lit-check-2026-12-22.md`) is also a report written by Claude Code (Anthropic) at the operator's request.
+It also records that some records found on 2026-11-18 were never written down by author, title or DOI.
 Claude is not an author.
 
 ## Licence
