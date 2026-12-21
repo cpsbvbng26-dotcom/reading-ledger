@@ -517,7 +517,7 @@ BREAKS = [
     (C[9], "CLAUDE.md loses rule 17", sub("CLAUDE.md", "同意があっても渡さない。", "同意があれば渡す。")),
     (C[10], "a sentence not in です/ます", add("README.md", "\n台帳は論文ごとに置く。\n")),
     (C[10], "you in English", add("README.en.md", "\nYour ledger is here.\n")),
-    (C[11], "a count that differs from the ledgers", sub("README.md", "台帳は 4 本です。", "台帳は 5 本です。")),
+    (C[11], "a count that differs from the ledgers", sub("README.md", "台帳は 5 本です。", "台帳は 6 本です。")),
     (C[11], "a number not in the ledger of numbers", add("README.md", "\n文献は 7 件を読みました。\n")),
     (C[12], "README.md does not link the English page", sub("README.md", "[English](./README.en.md)", "English")),
     (C[13], ".zenodo.json loses the disclosure", sub(".zenodo.json", "Claude is not an author.", "Claude helped.")),
