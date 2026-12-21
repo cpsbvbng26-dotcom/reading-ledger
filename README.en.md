@@ -9,7 +9,7 @@ The archive is on Zenodo. The DOI of the first version is [`10.5281/zenodo.24382
 ## Ledgers
 
 The ledgers are TOML files in `ledger/`, one per work.
-There are 5 ledgers with 99 items in all.
+There are 5 ledgers with 100 items in all.
 They cover the paper of golden-window-resolution, its continuity paper (`continuity/paper/joint-continuity.tex`, with `continuity/REFEREE.md`), and the literature check in `games/README.md` of trinity-operator.
 They also cover the records of the literature checks of 2026-11-18 and 2026-12-22, kept in `sources/`.
 The ledgers whose names start with `lit-check` are search records, not works: their items need not be cited anywhere.
