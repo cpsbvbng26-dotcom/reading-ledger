@@ -51,10 +51,23 @@ citation = "Hörner, J., Takahashi, S., Vieille, N. (2014). On the limit perfect
 title = "On the limit perfect public equilibrium payoff set in repeated and stochastic games"
 first_author = "Hörner"
 doi = "10.1016/j.geb.2013.12.010"
-reading = "abstract only"
+reading = "read"
+sections = "abstract; Section 1; Section 4 (the passage on fixed discount factors, Corollary 1); Section 5"
 date_read = "2026-12-22"
 evidence = "the section \"What was read\" of the report"
-note = "A candidate for one of the four records named only by subject in the paper."
+note = "A candidate for one of the four records named only by subject in the paper. Read in the Cowles Foundation Discussion Paper 1848 (version of 2012-02-14), not in the journal version, through an extraction tool."
+
+[[item]]
+key = "horner-takahashi-2016"
+citation = "Hörner, J., Takahashi, S. (2016). How fast do equilibrium payoff sets converge in repeated games?"
+title = "How fast do equilibrium payoff sets converge in repeated games?"
+first_author = "Hörner"
+doi = "10.1016/j.jet.2016.05.001"
+reading = "read"
+sections = "abstract; Sections 1, 2, 3.1 and 3.2"
+date_read = "2026-12-22"
+evidence = "the section \"What was read\" of the report"
+note = "Found while reading Hörner, Takahashi and Vieille; not one of the four records. Read in the Cowles Foundation Discussion Paper 2029 (version of 2016-01-26), not in the journal version, through an extraction tool."
 
 [[item]]
 key = "mossner-2010"
