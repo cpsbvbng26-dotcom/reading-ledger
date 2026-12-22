@@ -1,0 +1,127 @@
+# The reading ledger of one work: for each item of a search record, how far it was read, in which version, and when.
+# Field names and the reading vocabulary are explained in README.md. verification/check.py checks every field;
+# verification/check.py --online resolves every DOI and arXiv id at Crossref, DataCite and the arXiv API.
+# Seeded on 2026-12-22 from the report itself, named in [work].reading_source.
+
+[work]
+id = "lit-check-2026-12-22"
+title = "Literature check: the unread items behind Theorems R2, R3 and R5(3) of the Hexagon version of the golden-window paper"
+file = "sources/lit-check-2026-12-22.md"
+kind = "record"
+reading_source = "the report itself, kept as sources/lit-check-2026-12-22.md; its section \"What was read\" says how far each item was read"
+note = "A search record, not a work. Four records named in the paper only by subject were never written down by author, title or DOI; the four candidates here come from a new Crossref search on 2026-12-22 and may not be the same records."
+
+[[item]]
+key = "berg-kitti-2014"
+citation = "Berg, K., Kitti, M. (2014). Fractal geometry of equilibrium payoffs in discounted supergames"
+title = "Fractal geometry of equilibrium payoffs in discounted supergames"
+first_author = "Berg"
+doi = "10.1142/s0218348x14500169"
+reading = "read"
+sections = "abstract; Section 2 (Propositions 1–4); Section 3 (Proposition 5 and the affinity dimension); Section 4 (the no-conflict game)"
+date_read = "2026-12-22"
+evidence = "the section \"What was read\" of the report"
+note = "Read in the author's preprint dated 2012-11-06, kept by Aalto University, not in the journal version, through an extraction tool, not line by line."
+
+[[item]]
+key = "mailath-obara-sekiguchi-2002"
+citation = "Mailath, G. J., Obara, I., Sekiguchi, T. (2002). The maximum efficient equilibrium payoff in the repeated Prisoners' Dilemma"
+title = "The maximum efficient equilibrium payoff in the repeated Prisoners' Dilemma"
+first_author = "Mailath"
+doi = "10.1006/game.2001.0901"
+reading = "abstract only"
+date_read = "2026-12-22"
+evidence = "the section \"What was read\" of the report"
+note = "The working-paper version (Penn, PIER 01-014) is public, but its text could not be retrieved."
+
+[[item]]
+key = "gossner-horner-2010"
+citation = "Gossner, O., Hörner, J. (2010). When is the lowest equilibrium payoff in a repeated game equal to the minmax payoff?"
+title = "When is the lowest equilibrium payoff in a repeated game equal to the payoff?"
+first_author = "Gossner"
+doi = "10.1016/j.jet.2009.07.002"
+reading = "abstract only"
+date_read = "2026-12-22"
+evidence = "the section \"What was read\" of the report"
+note = "A candidate for one of the four records named only by subject in the paper. The title here is the one Crossref returned on 2026-12-22; the journal's title ends with \"equal to the minmax payoff?\", and the word minmax is missing from the Crossref record."
+
+[[item]]
+key = "horner-takahashi-vieille-2014"
+citation = "Hörner, J., Takahashi, S., Vieille, N. (2014). On the limit perfect public equilibrium payoff set in repeated and stochastic games"
+title = "On the limit perfect public equilibrium payoff set in repeated and stochastic games"
+first_author = "Hörner"
+doi = "10.1016/j.geb.2013.12.010"
+reading = "read"
+sections = "abstract; Section 1; Section 4 (the passage on fixed discount factors, Corollary 1); Section 5"
+date_read = "2026-12-22"
+evidence = "the section \"What was read\" of the report"
+note = "A candidate for one of the four records named only by subject in the paper. Read in the Cowles Foundation Discussion Paper 1848 (version of 2012-02-14), not in the journal version, through an extraction tool."
+
+[[item]]
+key = "horner-takahashi-2016"
+citation = "Hörner, J., Takahashi, S. (2016). How fast do equilibrium payoff sets converge in repeated games?"
+title = "How fast do equilibrium payoff sets converge in repeated games?"
+first_author = "Hörner"
+doi = "10.1016/j.jet.2016.05.001"
+reading = "read"
+sections = "abstract; Sections 1, 2, 3.1 and 3.2"
+date_read = "2026-12-22"
+evidence = "the section \"What was read\" of the report"
+note = "Found while reading Hörner, Takahashi and Vieille; not one of the four records. Read in the Cowles Foundation Discussion Paper 2029 (version of 2016-01-26), not in the journal version, through an extraction tool."
+
+[[item]]
+key = "mossner-2010"
+citation = "Mößner, B. (2010). On the joint spectral radius of matrices of order 2 with equal spectral radius"
+title = "On the joint spectral radius of matrices of order 2 with equal spectral radius"
+first_author = "Mößner"
+doi = "10.1007/s10444-009-9130-y"
+reading = "not read; cited as quoted in"
+quoted_in = "V. Kozyakin, An annotated bibliography on the convergence of matrix products and the theory of joint/generalized spectral radius (version of 2026-12-13)"
+date_read = "2026-12-22"
+evidence = "the section \"What was read\" of the report"
+note = "A candidate for one of the four records named only by subject in the paper. Only the bibliography's summary was read."
+
+[[item]]
+key = "wang-wen-2013"
+citation = "Wang, Wen (2013). The Finiteness Conjecture for the Joint Spectral Radius of a Pair of Matrices"
+title = "The Finiteness Conjecture for the Joint Spectral Radius of a Pair of Matrices"
+first_author = "Wang"
+doi = "10.1109/cis.2013.174"
+reading = "record only"
+date_read = "2026-12-22"
+evidence = "the section \"What was read\" of the report"
+note = "A candidate for one of the four records named only by subject in the paper."
+
+[[item]]
+key = "abreu-sannikov-2014"
+citation = "Abreu, D., Sannikov, Y. (2014). An algorithm for two-player repeated games with perfect monitoring. Theoretical Economics 9, 313–338"
+title = "An algorithm for two-player repeated games with perfect monitoring"
+first_author = "Abreu"
+doi = "10.3982/te1302"
+reading = "read"
+sections = "abstract; Sections 1–5; conclusion; Theorem 4 of the appendix"
+date_read = "2026-12-22"
+evidence = "the section \"What was read\" of the report"
+note = "Read in the published open-access version through an extraction tool."
+
+[[item]]
+key = "thomas-1995"
+citation = "Thomas, J. P. (1995). Subgame-perfect attainment of minimax punishments in discounted two-person games. Economics Letters 47, 1–4"
+title = "Subgame-perfect attainment of minimax punishments in discounted two-person games"
+first_author = "Thomas"
+doi = "10.1016/0165-1765(94)00507-x"
+reading = "abstract only"
+date_read = "2026-12-22"
+evidence = "the section \"What was read\" of the report"
+
+[[item]]
+key = "berg-karki-2018"
+citation = "Berg, K., Kärki, M. (2018). Critical discount factor values in discounted supergames. Games 9, 47"
+title = "Critical discount factor values in discounted supergames"
+first_author = "Berg"
+doi = "10.3390/g9030047"
+reading = "read"
+sections = "abstract; Sections 1 and 2; Section 5"
+date_read = "2026-12-22"
+evidence = "the section \"What was read\" of the report"
+note = "Read in the published open-access version through an extraction tool."
