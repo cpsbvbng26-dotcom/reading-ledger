@@ -336,6 +336,12 @@
    "first_author": "Berg",
    "fetched": "2026-11-19"
   },
+  "doi:10.3982/ecta14357": {
+   "registry": "crossref",
+   "title": "Algorithms for Stochastic Games With Perfect Monitoring",
+   "first_author": "Abreu",
+   "fetched": "2026-12-22"
+  },
   "doi:10.3982/te1302": {
    "registry": "crossref",
    "title": "An algorithm for two-player repeated games with perfect monitoring",
