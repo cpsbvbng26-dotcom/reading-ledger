@@ -12,8 +12,8 @@
 ## 台帳
 
 台帳は `ledger/` に、作品ごとに TOML で置いてあります。
-台帳は 5 本です。
-項目は合わせて 105 件です。
+台帳は 6 本です。
+項目は合わせて 109 件です。
 
 | 台帳 | 作品 | 読み方の記録の出どころ |
 | --- | --- | --- |
@@ -22,6 +22,7 @@
 | `trinity-operator-games.toml` | trinity-operator の `games/README.md` | 節 The literature check of 2026-11-18 の Sources of the check |
 | `lit-check-2026-11-18.toml` | 2026-11-18 の文献の確認の控え（`sources/lit-check-2026-11-18.md`） | 控えそのもの |
 | `lit-check-2026-12-22.toml` | 2026-12-22 の文献の確認の控え（`sources/lit-check-2026-12-22.md`） | 控えそのもの |
+| `lit-check-candidate-a-2026-12-22.toml` | 2026-12-22 の候補 A の文献の確認の控え（`sources/lit-check-candidate-a-2026-12-22.md`） | 控えそのもの |
 
 名が `lit-check` で始まる台帳は、作品ではなく検索の控えです。
 控えに挙がった文献は、どこにも引かれていなくても項目になります。
@@ -133,6 +134,10 @@ ORCID iD は [0009-0000-1406-0547](https://orcid.org/0009-0000-1406-0547) です
 控えは、手を加えずに置いています。
 2026-12-22 の控え（`sources/lit-check-2026-12-22.md`）も、運営者が求め、Claude Code（Anthropic）が書いた報告です。
 この控えは、2026-11-18 の確認で書名を書き留めなかった書誌が、どこにも残っていないことも記録しています。
+候補 A の控え（`sources/lit-check-candidate-a-2026-12-22.md`）は、運営者が求め、言語モデル Muse（Meta）が書いた報告です。
+Claude Code は、運営者を通して受け取った本文を、前書きを付けて置きました。
+受け取った本文は、最後の節の途中で切れています。
+Muse も著者ではありません。
 Claude は著者ではありません。
 
 ## ライセンス

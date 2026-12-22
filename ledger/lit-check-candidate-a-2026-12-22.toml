@@ -1,0 +1,58 @@
+# The reading ledger of one search record: how far each item was read, in which version, and when.
+# Field names and the reading vocabulary are explained in README.md. verification/check.py checks every field;
+# verification/check.py --online resolves every DOI and arXiv id at Crossref, DataCite and the arXiv API.
+# Seeded on 2026-12-22 from the report itself, named in [work].reading_source.
+
+[work]
+id = "lit-check-candidate-a-2026-12-22"
+title = "Literature check for candidate A: whether a three-player repeated game can have a non-polyhedral equilibrium payoff set at a rational discount factor"
+file = "sources/lit-check-candidate-a-2026-12-22.md"
+kind = "record"
+reading_source = "the report itself, kept as sources/lit-check-candidate-a-2026-12-22.md; for each work it says what was read and in which version"
+note = "A search record, not a work. The report was written by the language model Muse (Meta), not by Claude Code; the text received ends in the middle of its last section. The report prints DOIs for two of the four works only, so the other two items carry no DOI here."
+
+[[item]]
+key = "abreu-sannikov-2014"
+citation = "Abreu, D., Sannikov, Y. (2014). An algorithm for two-player repeated games with perfect monitoring. Theoretical Economics 9, 313–338"
+title = "An algorithm for two-player repeated games with perfect monitoring"
+first_author = "Abreu"
+doi = "10.3982/te1302"
+reading = "read"
+sections = "abstract; Theorem 1 (Section 3); Theorem 4 of the appendix; the end of Section 3 (p. 317) on three or more players"
+date_read = "2026-12-22"
+evidence = "the section on Abreu–Sannikov (2014) of the report"
+note = "Read in the journal's public PDF."
+
+[[item]]
+key = "abreu-brooks-sannikov-2020"
+citation = "Abreu, D., Brooks, B., Sannikov, Y. (2020). Algorithms for stochastic games with perfect monitoring. Econometrica 88(4), 1661–1695"
+title = "Algorithms for Stochastic Games With Perfect Monitoring"
+first_author = "Abreu"
+doi = "10.3982/ecta14357"
+reading = "read"
+sections = "abstract; Section 5.1 (The complexity of V); Online Appendix A (A.1–A.7)"
+date_read = "2026-12-22"
+evidence = "the section on Abreu–Brooks–Sannikov (2020) of the report"
+note = "Read in the authors' version dated 2019-12-31, not in the journal version, and in the official Online Appendix. It gives a three-player example at delta = 1/2 with countably many extreme equilibrium payoffs."
+
+[[item]]
+key = "mailath-obara-sekiguchi-2002"
+citation = "Mailath, G. J., Obara, I., Sekiguchi, T. (2002). The maximum efficient equilibrium payoff in the repeated prisoners' dilemma. Games and Economic Behavior 40(1), 99–122"
+title = "The maximum efficient equilibrium payoff in the repeated prisoners' dilemma"
+first_author = "Mailath"
+reading = "read"
+sections = "the whole working paper"
+date_read = "2026-12-22"
+evidence = "the section on Mailath–Obara–Sekiguchi (2002) of the report"
+note = "Read in PIER Working Paper 01-014 (University of Pennsylvania, November 2001), not in the journal version; the differences from the journal version were not checked. The DOI is in ledger/lit-check-2026-12-22.toml, where the same work is recorded as abstract only."
+
+[[item]]
+key = "judd-yeltekin-conklin-2003"
+citation = "Judd, K. L., Yeltekin, S., Conklin, J. (2003). Computing supergame equilibria. Econometrica 71(4), 1239–1254"
+title = "Computing supergame equilibria"
+first_author = "Judd"
+reading = "read"
+sections = "the whole paper"
+date_read = "2026-12-22"
+evidence = "the section on Judd–Yeltekin–Conklin (2003) of the report"
+note = "Read in the authors' revised version of September 2000, not in the journal version. The text of the report received ends in the middle of this section. The DOI is in ledger/lit-check-2026-12-22.toml, where the same work is recorded as record only."
