@@ -288,6 +288,12 @@
    "first_author": "Wang",
    "fetched": "2026-12-21"
   },
+  "doi:10.1111/1468-0262.t01-1-00445": {
+   "registry": "crossref",
+   "title": "Computing Supergame Equilibria",
+   "first_author": "Judd",
+   "fetched": "2026-12-22"
+  },
   "doi:10.1112/blms.70344": {
    "registry": "crossref",
    "title": "Hausdorff dimension of double‐base expansions and binary shifts with a hole",
@@ -311,6 +317,12 @@
    "title": "The Maximum Efficient Equilibrium Payoff in the Repeated Prisoners' Dilemma",
    "first_author": "Mailath",
    "fetched": "2026-11-19"
+  },
+  "doi:10.2307/1911307": {
+   "registry": "crossref",
+   "title": "The Folk Theorem in Repeated Games with Discounting or with Incomplete Information",
+   "first_author": "Fudenberg",
+   "fetched": "2026-12-22"
   },
   "doi:10.2307/2938299": {
    "registry": "crossref",
